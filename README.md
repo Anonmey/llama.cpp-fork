@@ -620,3 +620,12 @@ $ echo "source ~/.llama-completion.bash" >> ~/.bashrc
 - [nlohmann/json](https://github.com/nlohmann/json) - Single-header JSON library, used by various tools/examples - MIT License
 - [miniaudio.h](https://github.com/mackron/miniaudio) - Single-header audio format decoder, used by multimodal subsystem - Public domain
 - [subprocess.h](https://github.com/sheredom/subprocess.h) - Single-header process launching solution for C and C++ - Public domain
+
+## Fork-specific CI Status
+
+| Workflow | Status |
+|---|---|
+| Auto-sync | [![Sync Upstream](https://github.com/ghshhf/llama.cpp-fork/actions/workflows/sync-upstream.yml/badge.svg)](https://github.com/ghshhf/llama.cpp-fork/actions/workflows/sync-upstream.yml) |
+| C++ Lint | [![Clang Tidy](https://github.com/ghshhf/llama.cpp-fork/actions/workflows/clang-tidy.yml/badge.svg)](https://github.com/ghshhf/llama.cpp-fork/actions/workflows/clang-tidy.yml) |
+| Pre-commit | [![Pre-commit](https://github.com/ghshhf/llama.cpp-fork/actions/workflows/pre-commit.yml/badge.svg)](https://github.com/ghshhf/llama.cpp-fork/actions/workflows/pre-commit.yml) |
+| Python Lint | [![Python Lint](https://github.com/ghshhf/llama.cpp-fork/actions/workflows/python-lint.yml/badge.svg)](https://github.com/ghshhf/llama.cpp-fork/actions/workflows/python-lint.yml) |
